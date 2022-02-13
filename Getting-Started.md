@@ -54,6 +54,7 @@ An [integrated-development-environment](https://www.redhat.com/en/topics/middlew
 ### Visual Studio Code
 **Recommended Languages: HTML, CSS, JavaScript, C++, Python**
 #### Installing
+1. Install [Visual Studio Code](https://code.visualstudio.com/sha/download?build=stable&os=win32-x64-user)
 #### Setting Up
 ### CodeBlocks
 **Recommended Languages: C++** <br>
