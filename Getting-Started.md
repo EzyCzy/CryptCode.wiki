@@ -39,6 +39,8 @@ This can be seen by running these command in your Windows' command prompt [Windo
 > g++ --version <br>
 > gdb --version <br>
 
+If some of these steps are confusing for you, here's a [video](https://www.youtube.com/watch?v=0HD0pqVtsmw) as reference. 
+Feel free to contact any of the High Committee for help!
 ### MacOS
 Coming soon...
 
