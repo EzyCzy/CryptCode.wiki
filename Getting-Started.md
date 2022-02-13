@@ -53,6 +53,8 @@ Coming soon...
 An [integrated-development-environment](https://www.redhat.com/en/topics/middleware/what-is-ide) (IDE) is software for building applications that combines common developer tools into a single graphical user interface (GUI). 
 ### Visual Studio Code
 **Recommended Languages: HTML, CSS, JavaScript, C++, Python**
+#### Installing
+#### Setting Up
 ### CodeBlocks
 **Recommended Languages: C++** <br>
 Coming soon...
