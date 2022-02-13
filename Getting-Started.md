@@ -28,6 +28,7 @@ This can be seen by running these command in your Windows' command prompt [Windo
 > gcc --version <br>
 > g++ --version <br>
 > gdb --version <br>
+
 <br>To fix this issue we need to set the path variable in your device.
 1. Open your folder. This PC -> Device [Acer(C:) for me] -> msys64 -> mingw64 -> bin
 2. Move your pointer to the arrow upside down next to the reload icon and right click. Copy the path. E.g. (C:\msys64\mingw64\bin)
@@ -53,8 +54,8 @@ An [integrated-development-environment](https://www.redhat.com/en/topics/middlew
 ### Visual Studio Code
 **Recommended Languages: HTML, CSS, JavaScript, C++, Python**
 ### CodeBlocks
-**Recommended Languages: C++**
+**Recommended Languages: C++** <br>
 Coming soon...
 ### IntelliJ
-**Recommended Languages: Java**
+**Recommended Languages: Java** <br>
 Coming soon...
