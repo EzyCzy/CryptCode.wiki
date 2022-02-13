@@ -18,11 +18,13 @@ In this section we will go through installing compilers and several chosen IDE.
 6. Then, we need to install the debugger. Enter the following command. Press "Y" to proceed in the installation.
 > pacman -S mingw-w64-x86_64-gdb
 7. Run the following commands to ensure your installations had completed. If the terminal writes back the version of your compiler then it is completed.
-> gcc --version
+> gcc --version <br>
 > g++ --version
 > gdb --version
 
 **Setting Path Variable**
+Now we've installed the compilers, but your device haven't recognized it yet.
+This can be seen by running these command in your Windows' command prompt. 
 1. 
 ### MacOS
 Coming soon...
