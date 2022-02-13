@@ -9,8 +9,8 @@ In this section we will go through installing compilers and Visual Studio Code.
 ### MacOS
 Coming soon...
 
-##Integrated Development Environment (IDE)
+## Integrated Development Environment (IDE)
 
-## Visual Studio Code
-## CodeBlocks
-## IntelliJ
+### Visual Studio Code
+### CodeBlocks
+### IntelliJ
