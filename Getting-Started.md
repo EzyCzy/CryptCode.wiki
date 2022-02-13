@@ -2,7 +2,7 @@
 In this section we will go through installing compilers and several chosen IDE.
 
 ## Compiler
-[Compiler](https://www.britannica.com/technology/compiler) translates (compiles) source code written in a high-level language (e.g., C++) into a set of machine-language instructions that can be understood by a digital computer’s CPU. Compilers are very large programs, with error-checking and other abilities. Usually high-level-languages requires a compiler.
+[Compiler](https://www.britannica.com/technology/compiler) translates (compiles) source code written in a high-level language (e.g., C++) into a set of machine-language instructions that can be understood by a digital computer’s CPU. Compilers are very large programs, with error-checking and other abilities. Only high-level-languages requires a compiler. i.e. C++, C, Java and etc. Languages such as HTML, CSS, Python and JavaScript will not require a compiler.
 
 ### Windows
 #### C++
@@ -41,6 +41,10 @@ This can be seen by running these command in your Windows' command prompt [Windo
 
 If some of these steps are confusing for you, here's a [video](https://www.youtube.com/watch?v=0HD0pqVtsmw) as reference. 
 Feel free to contact any of the High Committee for help!
+
+#### Java
+Coming soon...
+
 ### MacOS
 Coming soon...
 
