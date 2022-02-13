@@ -55,7 +55,15 @@ An [integrated-development-environment](https://www.redhat.com/en/topics/middlew
 **Recommended Languages: HTML, CSS, JavaScript, C++, Python**
 #### Installing
 1. Install [Visual Studio Code](https://code.visualstudio.com/sha/download?build=stable&os=win32-x64-user)
+2. After fully installing the IDE, run it.
+3. Go to Extension (Ctrl + Shift + X) then, install CodeRunner. Restart the IDE.
+4. You're good to go!
 #### Setting Up
+Adjustment is required to utilize C++
+1. Go to Extension (Ctrl + Shift + X)
+2. Install C/C++ Extension and restart the IDE.
+3. Reopen the IDE then, press the Gear Icon (Left-Bottom Corner), then choose the Setting option
+4. 
 ### CodeBlocks
 **Recommended Languages: C++** <br>
 Coming soon...
