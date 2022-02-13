@@ -19,7 +19,7 @@ In this section we will go through installing compilers and several chosen IDE.
 > pacman -S mingw-w64-x86_64-gdb
 7. Run the following commands to ensure your installations had completed. If the terminal writes back the version of your compiler then it is completed.
 > gcc --version <br>
-> g++ --version
+> g++ --version <br>
 > gdb --version
 
 **Setting Path Variable**
