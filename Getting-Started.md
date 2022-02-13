@@ -2,13 +2,17 @@
 In this section we will go through installing compilers and several chosen IDE.
 
 ## Compiler
-[Compiler](https://www.britannica.com/technology/compiler) translates (compiles) source code written in a high-level language (e.g., C++) into a set of machine-language instructions that can be understood by a digital computer’s CPU. Compilers are very large programs, with error-checking and other abilities.
+[Compiler](https://www.britannica.com/technology/compiler) translates (compiles) source code written in a high-level language (e.g., C++) into a set of machine-language instructions that can be understood by a digital computer’s CPU. Compilers are very large programs, with error-checking and other abilities. Usually high-level-languages requires a compiler.
 
 ### Windows
+#### C++
 1. Install [MSYS2](https://github.com/msys2/msys2-installer/releases/download/2022-01-28/msys2-x86_64-20220128.exe)
 2. Run the installer and download to your desired *Installation Folder*. Run MSYS2.
 3. After the terminal has opened, enter the following command. Press "Y" to proceed in the installation, right after the installation is done quit the terminal.
 > pacman -Syu
+4. Open MSYS2 from the Start menu. Then, update all packages by entering the command below. Press "Y" to proceed in updating.
+> pacman - Su 
+5. Now that MSYS2 is ready, you can install some compiler. 
 ### MacOS
 Coming soon...
 
