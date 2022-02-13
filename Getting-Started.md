@@ -6,13 +6,24 @@ In this section we will go through installing compilers and several chosen IDE.
 
 ### Windows
 #### C++
+**Installing**
 1. Install [MSYS2](https://github.com/msys2/msys2-installer/releases/download/2022-01-28/msys2-x86_64-20220128.exe)
 2. Run the installer and download to your desired *Installation Folder*. Run MSYS2.
 3. After the terminal has opened, enter the following command. Press "Y" to proceed in the installation, right after the installation is done quit the terminal.
 > pacman -Syu
 4. Open MSYS2 from the Start menu. Then, update all packages by entering the command below. Press "Y" to proceed in updating.
 > pacman - Su 
-5. Now that MSYS2 is ready, you can install some compiler. 
+5. Now that MSYS2 is ready, you can install some compiler. Enter the following command. Press "Y" to proceed in the installation.
+> pacman -S mingw-w64-x86_64-gcc
+6. Then, we need to install the debugger. Enter the following command. Press "Y" to proceed in the installation.
+> pacman -S mingw-w64-x86_64-gdb
+7. Run the following commands to ensure your installations had completed. If the terminal writes back the version of your compiler then it is completed.
+> gcc --version
+> g++ --version
+> gdb --version
+
+**Setting Path Variable**
+1. 
 ### MacOS
 Coming soon...
 
