@@ -10,7 +10,7 @@ In this section we will go through installing compilers and Visual Studio Code.
 Coming soon...
 
 ## Integrated Development Environment (IDE)
-An [integrated development environment](https://www.redhat.com/en/topics/middleware/what-is-ide#:~:text=An%20integrated%20development%20environment%20(IDE,graphical%20user%20interface%20(GUI)) (IDE) is software for building applications that combines common developer tools into a single graphical user interface (GUI). 
+An [integrated-development-environment](https://www.redhat.com/en/topics/middleware/what-is-ide#:~:text=An%20integrated%20development%20environment%20(IDE,graphical%20user%20interface%20(GUI)) (IDE) is software for building applications that combines common developer tools into a single graphical user interface (GUI). 
 ### Visual Studio Code
 ### CodeBlocks
 ### IntelliJ
