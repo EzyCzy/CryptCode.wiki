@@ -22,10 +22,23 @@ In this section we will go through installing compilers and several chosen IDE.
 > g++ --version <br>
 > gdb --version
 
-**Setting Path Variable**
+**Setting Path Variable** <br>
 Now we've installed the compilers, but your device haven't recognized it yet.
-This can be seen by running these command in your Windows' command prompt. 
-1. 
+This can be seen by running these command in your Windows' command prompt [Window Key + R, execute "cmd"]. 
+> gcc --version <br>
+> g++ --version <br>
+> gdb --version <br>
+To fix this issue we need to set the path variable in your device.
+1. Open your folder. This PC -> Device [Acer(C:) for me] -> msys64 -> mingw64 -> bin
+2. Move your pointer to the arrow upside down next to the reload icon and right click. Copy the path. E.g. (C:\msys64\mingw64\bin)
+3. From the Start button, search for "Edit environment variables for your account" and click.
+4. Find PATH or Path then right click.
+5. Click "New" then paste your copied path. Press Ok. 
+6. Recheck if your device recognize the compilers by the following commands. If the terminal writes back the version of your compiler then you're good to go!
+> gcc --version <br>
+> g++ --version <br>
+> gdb --version <br>
+
 ### MacOS
 Coming soon...
 
