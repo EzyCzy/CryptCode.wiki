@@ -29,7 +29,7 @@ This can be seen by running these command in your Windows' command prompt [Windo
 > g++ --version <br>
 > gdb --version <br>
 
-<br>To fix this issue we need to set the path variable in your device.
+To fix this issue we need to set the path variable in your device.
 1. Open your folder. This PC -> Device [Acer(C:) for me] -> msys64 -> mingw64 -> bin
 2. Move your pointer to the arrow upside down next to the reload icon and right click. Copy the path. E.g. (C:\msys64\mingw64\bin)
 3. From the Start button, search for "Edit environment variables for your account" and click.
