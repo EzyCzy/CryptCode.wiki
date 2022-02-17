@@ -96,6 +96,10 @@ Adjustment is required to utilize C++
     ]
 }
 ```
+4. Restart your IDE and start coding!
+
+If some of these steps are confusing for you, here's a [video](https://www.youtube.com/watch?v=0HD0pqVtsmw) as reference. 
+Feel free to contact any of the High Committee for help!
 ### CodeBlocks
 **Recommended Languages: C++** <br>
 Coming soon...
