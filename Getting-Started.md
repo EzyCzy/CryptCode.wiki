@@ -64,7 +64,8 @@ Adjustment is required to utilize C++
 2. Install C/C++ Extension and restart the IDE.
 3. Now, hover over top-left "Run" button and click "Open Configuration"
 4. A new tab named "launch.json" will appear. Copy and paste the following script.
-``{
+```json
+{
     "version": "0.2.0",
     "configurations": [
         {
@@ -93,7 +94,8 @@ Adjustment is required to utilize C++
             ]
         }
     ]
-}``
+}
+```
 ### CodeBlocks
 **Recommended Languages: C++** <br>
 Coming soon...
