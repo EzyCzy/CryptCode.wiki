@@ -62,8 +62,38 @@ An [integrated-development-environment](https://www.redhat.com/en/topics/middlew
 Adjustment is required to utilize C++
 1. Go to Extension (Ctrl + Shift + X)
 2. Install C/C++ Extension and restart the IDE.
-3. Reopen the IDE then, press the Gear Icon (Left-Bottom Corner), then choose the Setting option
-4. 
+3. Now, hover over top-left "Run" button and click "Open Configuration"
+4. A new tab named "launch.json" will appear. Copy and paste the following script.
+`{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "(gdb) Launch",
+            "type": "cppdbg",
+            "request": "launch",
+            "program": "enter program name, for example ${workspaceFolder}/a.exe",
+            "args": [],
+            "stopAtEntry": false,
+            "cwd": "${fileDirname}",
+            "environment": [],
+            "externalConsole": false,
+            "MIMode": "gdb",
+            "miDebuggerPath": "/path/to/gdb",
+            "setupCommands": [
+                {
+                    "description": "Enable pretty-printing for gdb",
+                    "text": "-enable-pretty-printing",
+                    "ignoreFailures": true
+                },
+                {
+                    "description": "Set Disassembly Flavor to Intel",
+                    "text": "-gdb-set disassembly-flavor intel",
+                    "ignoreFailures": true
+                }
+            ]
+        }
+    ]
+}`
 ### CodeBlocks
 **Recommended Languages: C++** <br>
 Coming soon...
