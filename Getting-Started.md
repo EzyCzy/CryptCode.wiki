@@ -62,38 +62,28 @@ An [integrated-development-environment](https://www.redhat.com/en/topics/middlew
 Adjustment is required to utilize C++
 1. Go to Extension (Ctrl + Shift + X)
 2. Install C/C++ Extension and restart the IDE.
-3. Now, hover over top-left "Run" button and click "Open Configuration"
-4. A new tab named "launch.json" will appear. Copy and paste the following script.
+3. Open VSC and Click Ctrl + Shift + P. A small command prompt will appear.
+4. Enter: "C/C++: Edit Configurations(JSON)". Then Copy and paste the following script to "c_cpp_properties.json"
 ```json
 {
-    "version": "0.2.0",
     "configurations": [
         {
-            "name": "(gdb) Launch",
-            "type": "cppdbg",
-            "request": "launch",
-            "program": "enter program name, for example ${workspaceFolder}/a.exe",
-            "args": [],
-            "stopAtEntry": false,
-            "cwd": "${fileDirname}",
-            "environment": [],
-            "externalConsole": false,
-            "MIMode": "gdb",
-            "miDebuggerPath": "/path/to/gdb",
-            "setupCommands": [
-                {
-                    "description": "Enable pretty-printing for gdb",
-                    "text": "-enable-pretty-printing",
-                    "ignoreFailures": true
-                },
-                {
-                    "description": "Set Disassembly Flavor to Intel",
-                    "text": "-gdb-set disassembly-flavor intel",
-                    "ignoreFailures": true
-                }
-            ]
+            "name": "Win32",
+            "includePath": [
+                "${workspaceFolder}/**"
+            ],
+            "defines": [
+                "_DEBUG",
+                "UNICODE",
+                "_UNICODE"
+            ],
+            "compilerPath": "C:\\msys64\\mingw64\\bin\\gcc.exe",
+            "cStandard": "gnu17",
+            "cppStandard": "gnu++17",
+            "intelliSenseMode": "windows-gcc-x64"
         }
-    ]
+    ],
+    "version": 4
 }
 ```
 4. Restart your IDE and start coding!
