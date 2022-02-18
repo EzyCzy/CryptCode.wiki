@@ -63,7 +63,7 @@ Adjustment is required to utilize C++
 1. Go to Extension (Ctrl + Shift + X)
 2. Install C/C++ Extension and restart the IDE.
 3. Open VSC and Click Ctrl + Shift + P. A small command prompt will appear.
-4. Enter: "C/C++: Edit Configurations(JSON)". Then Copy and paste the following script to "c_cpp_properties.json"
+4. Enter: "C/C++: Edit Configurations(JSON)". "c_cpp_properties.json" is a .json file for C++. Copy and paste the following script to the file.
 ```json
 {
     "configurations": [
